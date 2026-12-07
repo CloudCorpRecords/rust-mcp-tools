@@ -1,0 +1,17 @@
+[package]
+name = "todoist-connector"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "A lean native Todoist client for terminals and AI agents: CLI + MCP server in one Rust binary, replacing the Electron app for list / add / complete / reschedule / search / projects."
+
+[[bin]]
+name = "todoist-connector"
+path = "src/main.rs"
+
+[dependencies]
+agent-chassis = { path = "../../crates/agent-chassis" }
+serde.workspace = true
+serde_json.workspace = true
+ureq = { version = "2", features = ["json"] }
